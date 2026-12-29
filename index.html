@@ -1,10 +1,11 @@
 <!doctype html>
 <html lang="ru"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ULSA — сумки и аксессуары из тайвека ручной работы в Казани</title>
-<meta name="description" content="Мастерская УЛЬСА. Шопперы, сумки через плечо и аксессуары из тайвека от Марины Менделеевой. Выберите модель или обсудите индивидуальный заказ.">
+<title>УЛЬСА — сумки и аксессуары из тайвека ручной работы в Казани</title>
+<meta name="description" content="Мастерская УЛЬСА в Казани. Невесомые влагостойкие сумки, шопперы, рюкзаки и аксессуары из тайвека от Марины Менделеевой. 20+ цветов, машинная стирка, доставка по России.">
 <meta name="theme-color" content="#faf9f5"><link rel="icon" href="mark.svg">
-<meta property="og:title" content="ULSA — сумки и аксессуары из тайвека">
+<meta property="og:title" content="УЛЬСА — сумки и аксессуары из тайвека">
+<meta property="og:description" content="Ручная работа в Казани с 2020 года. 20 моделей сумок, шопперов и аксессуаров из тайвека. Можно стирать в машинке, доставка по всей России.">
 <meta property="og:image" content="https://ulsa-studio.ru/images/772-3.jpg">
 <link rel="preload" href="fonts/Manrope.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="style.css"><script src="catalog.js" defer></script><script src="shop.js" defer></script>
@@ -19,49 +20,96 @@
 </svg>
 <header class="wrap">
 <button class="mobile" data-act="menu" aria-label="Меню"><svg><use href="#menu"/></svg></button>
-<a class="logo" href="#top" aria-label="ULSA, главная">ULSA<img src="mark.svg" alt=""></a>
-<nav><a href="#catalog">Каталог</a><a href="#studio">О бренде</a><a href="#delivery">Доставка и оплата</a><a href="#contacts">Контакты</a></nav>
+<a class="logo" href="#top" aria-label="УЛЬСА, главная">УЛЬСА<img src="mark.svg" alt=""></a>
+<nav><a href="#catalog">Каталог</a><a href="#material">О тайвеке</a><a href="#studio">О бренде</a><a href="#reviews">Отзывы</a><a href="#delivery">Доставка</a><a href="#contacts">Контакты</a></nav>
 <div class="tools"><button data-act="liked" aria-label="Избранное"><svg><use href="#heart"/></svg><i hidden></i></button>
 <button data-act="cart"><svg><use href="#bag"/></svg><span>Корзина</span><b id="count">0</b></button></div>
 </header>
 <main>
 <section class="hero">
 <div class="intro">
-<div class="label"><span></span>Ручная работа &nbsp; / &nbsp; Казань</div>
+<div class="label"><span></span>Ручная работа &nbsp;/&nbsp; Казань &nbsp;/&nbsp; с 2020 года</div>
 <h1>Сумки и<br>аксессуары<br><em>из тайвека</em></h1>
+<p class="lead">Невесомые, прочные и влагостойкие — можно стирать в машинке. Более 20 цветов, выбор подкладки и пошив под ваши задачи.</p>
+<div class="hero-actions">
 <a class="primary" href="#catalog">Смотреть каталог <svg class="down"><use href="#arrow"/></svg></a>
+<a class="under" href="#offline">Где потрогать в Казани <svg class="down"><use href="#arrow"/></svg></a>
+</div>
 </div>
 <div class="feature" aria-label="Избранные модели">
-<button class="photo" data-act="feature"><img id="main-photo" class="reverse" src="images/772-0.jpg" alt="Белая сумка «Кобура» через плечо" fetchpriority="high"></button>
+<button class="photo" data-act="feature"><img id="main-photo" class="reverse" src="images/772-0.jpg" alt="Сумка «Кобура» через плечо" fetchpriority="high"></button>
 <div class="caption">
 <button data-act="feature" class="name" aria-live="polite"><span id="hero-title">Сумка «Кобура»</span> <svg class="up"><use href="#arrow"/></svg></button>
-<div class="slides"><button data-act="prev" class="round" aria-label="Предыдущая модель"><svg class="left"><use href="#arrow"/></svg></button><button data-act="next" class="round" aria-label="Следующая модель"><svg><use href="#arrow"/></svg></button></div>
+<div class="slides"><button data-act="prev" class="round" aria-label="Предыдущая модель"><svg class="left"><use href="#arrow"/></svg></button><button data-act="next" class="round" aria-label="Следующая модель"><svg class="left" style="transform:none"><use href="#arrow"/></svg></button></div>
 </div>
 </div>
 </section>
+
 <section id="catalog" class="wrap block">
 <div class="section-title"><h2>Каталог<sup id="qty"></sup></h2>
-<div class="pills" aria-label="Категории"><button data-filter="all" aria-pressed="true">Все</button><button data-filter="bags" aria-pressed="false">Сумки</button><button data-filter="acc" aria-pressed="false">Аксессуары</button></div></div>
+<div class="pills" aria-label="Категории"><button data-filter="all" aria-pressed="true">Все</button><button data-filter="bags" aria-pressed="false">Сумки и рюкзаки</button><button data-filter="shoppers" aria-pressed="false">Шопперы</button><button data-filter="acc" aria-pressed="false">Аксессуары</button></div></div>
 <div class="grid" id="goods"></div>
 <noscript>Включите JavaScript для просмотра каталога или свяжитесь с мастерской по телефону внизу страницы.</noscript>
 </section>
+
+<section id="material" class="wrap block props">
+<div class="section-title"><div><div class="label"><span></span>Материал и уход</div><h2>Тайвек — не просто <em>«бумага»</em></h2></div>
+<p class="subcopy">Тайвек — переработанный полиэтилен высокой плотности. Он выглядит как крафтовая мятая бумага, но служит годами и заменяет тяжёлые кожаные сумки.</p></div>
+<div class="cards4">
+<article class="prop"><span>01</span><h3>Невесомый и <em>прочный</em></h3><p>Почти ничего не весит, не рвётся от прикосновений, а неповторимый рисунок складок с каждой прогулкой становится только фактурнее.</p></article>
+<article class="prop"><span>02</span><h3>Не боится <em>дождя и мороза</em></h3><p>Влагостойкий материал выдерживает снег, дождь и перепады температур. Для шопперов оптимальная нагрузка — до 2–2,5 кг.</p></article>
+<article class="prop"><span>03</span><h3>Стирка при <em>30 °C</em></h3><p>Можно протирать влажной салфеткой с мыльным раствором, стирать вручную или в машинке при 30 °C и 800 об/мин. Памятка по уходу — в каждом заказе.</p></article>
+<article class="prop"><span>04</span><h3>Детали <em>под вас</em></h3><p>Более 20 сочетаний цветов, выбор хлопковой подкладки, короткие ручки, доп. карманы, семейные комплекты и корпоративные заказы с вышивкой.</p></article>
+</div>
+</section>
+
 <section class="studio wrap" id="studio">
-<img src="images/900-0.jpg" loading="lazy" alt="Марина с аксессуарами УЛЬСА">
+<img src="images/900-0.jpg" loading="lazy" alt="Марина Менделеева с аксессуарами УЛЬСА">
 <div><div class="label"><span></span>Мастерская УЛЬСА</div>
 <h2>Началось с одного <em>шоппера</em></h2>
-<p>В 2020 году Марина Менделеева сшила в Казани первую сумку для себя. Сегодня в её мастерской рождаются и большие городские шопперы, и маленькие косметички с татарскими узорами.</p>
-<p>Тайвек похож на мятую бумагу, но сделан из полиэтилена. Он лёгкий, прочный, а рисунок складок у каждой вещи свой.</p>
-<a class="under" href="https://t.me/ulsa_studio" target="_blank" rel="noopener">Заглянуть в мастерскую <svg class="up"><use href="#arrow"/></svg></a></div>
+<p>В 2020 году казанский дизайнер Марина Менделеева сшила первый крафтовый шоппер для себя. Уже 6 лет в её мастерской рождаются сумки, рюкзаки и косметички с татарскими орнаментами — а название <strong>УЛЬСА</strong> сложено из первых слогов имён её детей, Ульяны и Саши.</p>
+<p>Каждое изделие шьётся вручную с бережным отношением к материалу: даже обрезки тайвека идут в дело — из них вырезаются сердечки для лимитированных коллекций.</p>
+<ul class="milestones">
+<li>Показ <strong>Volga Fashion Week</strong></li>
+<li>Лекция в <strong>Национальном музее РТ</strong></li>
+<li><strong>Open Space Market</strong>, <strong>ИЗЮМ</strong>, <strong>ГринМаркет</strong>, <strong>Дизайн-выходные</strong></li>
+</ul>
+<a class="under" href="https://t.me/ulsa_studio" target="_blank" rel="noopener">Заглянуть в мастерскую в Telegram <svg class="up"><use href="#arrow"/></svg></a></div>
 </section>
-<section class="wrap block faq" id="delivery"><h2>Доставка <br>и <em>оплата</em></h2>
-<div><details open><summary>Как сделать заказ?</summary><p>Добавьте изделия в корзину и выберите мессенджер. Отправьте подготовленное сообщение Марине. Она уточнит наличие, сроки пошива и итоговую сумму с доставкой.</p></details>
-<details><summary>Как получить заказ?</summary><p>В Казани возможен самовывоз. В другие города отправляем по договорённости. Укажите город в заказе, чтобы узнать способы, сроки и стоимость доставки.</p></details>
-<details><summary>Как оплатить?</summary><p id="payment-info">Способ оплаты согласуйте с Мариной после подтверждения заказа. Предоплата на сайте пока недоступна.</p></details>
-<details><summary>Можно изменить размер или цвет?</summary><p>Да, напишите пожелания в комментарии к заказу. Марина подскажет, какие материалы есть в мастерской и как изменятся цена и сроки пошива.</p></details>
+
+<section id="reviews" class="wrap block reviews">
+<div class="section-title"><div><div class="label"><span></span>Настоящие отклики · 5,0 во ВКонтакте</div><h2>Слова <em>покупателей</em></h2></div>
+<p class="subcopy">Марина принципиально не даёт скидки за отзывы — здесь только живые впечатления людей из Казани, Самары, Нижнего Новгорода, Новосибирска и путешествий по миру.</p></div>
+<div class="quotes">
+<blockquote><p>«Беру её с собой везде, во все путешествия! Теперь эта сумка побывала и в нескольких городах Китая — даже местные делали комплименты и спрашивали, откуда взяла такую».</p><footer><strong>Юлиана</strong> · путешествия с сумкой УЛЬСА</footer></blockquote>
+<blockquote><p>«Наслаждаюсь! Ношу с огромным удовольствием — очень стильный, вместительный и очень удобный».</p><footer><strong>Эльвира</strong> · чёрный горизонтальный шоппер</footer></blockquote>
+<blockquote><p>«Мы сами конструируем и шьём одежду, давно присматривались к этому необычному материалу. Сначала подарили белую сумочку подруге на день рождения, а теперь у нас в коллективе уже четвёртый шоппер УЛЬСА».</p><footer><strong>Елена и коллеги</strong> · Нижний Новгород</footer></blockquote>
+<blockquote><p>«Очень удобный, лёгкий и просто стирается. Не промокает, легко ухаживать — брала на маркете и ношу с удовольствием».</p><footer><strong>Альбина и Наташа</strong> · отзывы 5,0 во ВКонтакте</footer></blockquote>
+</div>
+</section>
+
+<section class="wrap block faq" id="delivery">
+<div class="faq-side">
+<h2>Доставка,<br>уход и <em>оплата</em></h2>
+<div class="offline" id="offline">
+<div class="label"><span></span>Посмотреть вживую в Казани</div>
+<h3>Где потрогать и купить сразу</h3>
+<ul>
+<li><strong>Магазин локальных брендов «КАМКА»</strong><span>ул. Марселя Салимжанова, 23 · ежедневно 11:00–20:00 · <a href="https://t.me/kamkaart" target="_blank" rel="noopener">@kamkaart ↗</a></span></li>
+<li><strong>Павильон «Парки и скверы Казани»</strong><span>набережная оз. Кабан (у театра им. К. Тинчурина со стороны ул. Марджани) · ежедневно 9:00–21:00</span></li>
+<li><strong>Самовывоз из мастерской</strong><span>район ул. Чистопольской · по договорённости с Мариной</span></li>
+</ul>
+</div>
+</div>
+<div><details open><summary>Как сделать заказ?</summary><p>Добавьте модели в корзину и выберите удобный мессенджер. Заказы принимает лично Марина — она подтвердит наличие, подберёт с вами подкладку, уточнит сроки пошива и итоговую сумму с доставкой.</p></details>
+<details><summary>Как доставляете по России и как упакован заказ?</summary><p>Отправляем по всей России: <strong>Яндекс Доставкой</strong> (быстро и выгодно до ПВЗ с хранением неделю), а также <strong>СДЭК</strong>, <strong>Почтой России</strong> и <strong>Ozon</strong>. Каждый заказ упакован в крафтовую бумагу с визиткой, памяткой по уходу и личным пожеланием, подписанным Мариной от руки — удобно сразу дарить.</p></details>
+<details><summary>Как ухаживать за тайвеком и можно ли стирать?</summary><p>Небольшие загрязнения достаточно протереть влажной салфеткой с мыльным раствором. Для полноценной чистки сумки можно стирать вручную или в стиральной машине при <strong>30 °C и 800 об/мин</strong> (светлые оттенки — белый и розовый — отлично переносят машинную стирку).</p></details>
+<details><summary>Можно выбрать цвет, подкладку или изменить размер?</summary><p>Да! Доступно более 20 сочетаний цветов тайвека и выбор расцветки хлопковой подкладки. По запросу добавим короткие ручки или внутренний карман на молнии, изменим габариты, сошьём парный комплект family look или корпоративные сумки с вышивкой для вашей команды.</p></details>
+<details><summary>Как оплатить заказ?</summary><p id="payment-info">Способ оплаты согласуйте с Мариной после подтверждения заказа. Оплата напрямую на сайте по СБП появится позже — переводите деньги только после личного подтверждения в чате.</p></details>
 </div></section>
 </main>
-<footer class="wrap" id="contacts"><div><div class="label"><span></span>Контакты</div><a class="number" href="tel:+79231899416">+7 923 189-94-16</a></div>
-<div class="links"><a href="https://t.me/ulsa_studio" target="_blank" rel="noopener">Telegram · @ulsa_studio ↗</a><a href="https://vk.ru/ulsatyvek" target="_blank" rel="noopener">ВКонтакте ↗</a><a target="_blank" rel="noopener" href="https://wa.me/79231899416">WhatsApp ↗</a><button data-act="max">MAX ↗</button></div>
-<div class="bottom"><span>© ULSA Studio &nbsp;·&nbsp; Казань</span><a href="#top">Наверх ↑</a></div></footer>
+<footer class="wrap" id="contacts"><div><div class="label"><span></span>Контакты мастерской УЛЬСА</div><a class="number" href="tel:+79231899416">+7 923 189-94-16</a><p class="foot-note">Казань, ул. Чистопольская · отправка заказов по всей России</p></div>
+<div class="links"><a href="https://t.me/ulsa_studio" target="_blank" rel="noopener">Канал Telegram · @ulsa_studio ↗</a><a href="https://t.me/Marina_ULSA" target="_blank" rel="noopener">Написать Марине · @Marina_ULSA ↗</a><a href="https://vk.ru/ulsatyvek" target="_blank" rel="noopener">ВКонтакте · ulsatyvek ↗</a><a target="_blank" rel="noopener" href="https://wa.me/79231899416">WhatsApp ↗</a><button data-act="max">MAX ↗</button></div>
+<div class="bottom"><span>© Мастерская УЛЬСА &nbsp;·&nbsp; Казань</span><a href="#top">Наверх ↑</a></div></footer>
 <dialog id="panel" aria-labelledby="headline"><button data-act="close" class="round exit" aria-label="Закрыть"><svg><use href="#close"/></svg></button><div id="content"></div></dialog>
 </body></html>
