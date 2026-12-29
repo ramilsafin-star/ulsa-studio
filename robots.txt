@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ulsa-studio.ru/sitemap.xml
